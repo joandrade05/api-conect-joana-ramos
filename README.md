@@ -23,10 +23,10 @@ Fornecer um serviço backend para gerenciamento de usuários, permitindo:
 ### Instalação
 ```bash
 # Clone o repositório
-git clone https://github.com/SEU-USUARIO/api-connect-SEU-NOME.git
+git clone https://github.com/joandrade05/api-connect-Joana-Ramos.git
 
 # Acesse a pasta do projeto
-cd api-connect-SEU-NOME
+cd api-connect-Joana-Ramos
 
 # Instale as dependências
 npm install
